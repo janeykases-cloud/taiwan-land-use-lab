@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172f25">
+<meta name="description" content="翰林版五上社會第四單元，從地形、河川與海岸找證據，練習為土地做選擇。">
+<title>山海之間｜臺灣土地探究站</title>
+<style>
+:root {
+  --ink:#213731;--forest:#18372b;--green:#245d47;--light:#e0ece1;--muted:#4d6058;
+  --bg:#f2f3ed;--paper:#fffef9;--line:#d0d9cf;--sand:#f5d889;--clay:#a24528;--teal:#245a63;
+  --accent:#dfeae0;--serif:"Songti TC","Noto Serif TC","PMingLiU",serif;
+  --sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:85px}
+body{margin:0;color:var(--ink);background:var(--bg);font:1rem/1.68 var(--sans)}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+p{margin:.52rem 0 .95rem}
+h1,h2,h3,h4{line-height:1.3;margin:0;text-wrap:balance}
+h1,h2{font-family:var(--serif);font-weight:800}
+h2{font-size:clamp(1.55rem,3vw,2.3rem)}
+h3{font-size:1.16rem}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #b9512e;outline-offset:4px}
+.frame{width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.skip{position:absolute;top:-6rem;left:1rem;z-index:10;background:white;padding:.6rem}
+.skip:focus{top:.6rem}
+.top{position:sticky;z-index:4;top:0;background:#fbfcf6;border-bottom:1px solid var(--line)}
+.bar{min-height:69px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+.brand{display:flex;gap:.7rem;align-items:center;text-decoration:none;line-height:1.15;font:800 1.24rem/1.15 var(--serif);white-space:nowrap}
+.brand small{display:block;font:700 .78rem/1.2 var(--sans);margin-top:.23rem;letter-spacing:.075em}
+.brand-mark{position:relative;display:block;background:#e3ede0;border:1px solid #728a79;width:41px;height:41px;border-radius:50%;flex:none;overflow:hidden}
+.brand-mark::before{position:absolute;content:"";inset:7px 7px 12px;background:#245d47;clip-path:polygon(0 100%,38% 25%,51% 48%,68% 0,100% 100%)}
+.brand-mark::after{position:absolute;content:"";inset:26px 6px 6px;border-top:2px solid #377c77;border-bottom:2px solid #377c77;border-radius:50%}
+.main-nav{display:flex;gap:clamp(.8rem,3vw,2.3rem);align-items:center}
+.main-nav a,.log-link{font-size:.94rem;font-weight:800;text-decoration:none;white-space:nowrap}
+.main-nav a{padding:.55rem .18rem}
+.main-nav a[aria-current]{box-shadow:inset 0 -2px var(--clay);color:var(--clay)}
+.log-link{display:inline-flex;align-items:center;gap:.37rem;padding:.36rem .65rem;border:1px solid #b9cbbb;border-radius:999px}
+.log-link b{background:#e5efe1;border-radius:999px;padding:.02rem .36rem}
+.hero{position:relative;isolation:isolate;margin-top:25px;min-height:490px;border-radius:17px;overflow:hidden;background:#1b382b;color:#f9fbec;display:flex;align-items:center;box-shadow:0 14px 32px #273c2c24}
+.hero-image{position:absolute;z-index:-2;inset:0 0 0 29%;background:#54867e}
+.hero-image img{height:100%;object-fit:cover;object-position:center 48%}
+.hero::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#162f25 3%,#162f25 28%,#162f25e8 43%,#162f2542 68%,#162f2515),linear-gradient(0deg,#123327b0,transparent 39%)}
+.hero-copy{padding:3.4rem clamp(1.6rem,5.8vw,4.6rem);max-width:670px}
+.eyebrow{font-size:.88rem;letter-spacing:.08em;font-weight:800;color:var(--clay);margin:0 0 .6rem}
+.hero .eyebrow{color:#f5da92;display:flex;align-items:center;gap:.55rem}
+.hero .eyebrow::before{content:"";width:20px;height:1px;background:currentColor}
+.hero h1{font-size:clamp(3.3rem,7.4vw,6.8rem);line-height:1.05;letter-spacing:.035em}
+.hero h1 em{display:block;margin-top:.6rem;color:#f5da92;font:700 clamp(1.35rem,3.1vw,2.3rem)/1.25 var(--serif);letter-spacing:.1em}
+.hero .question{color:#f2f3e2;margin:1.2rem 0 1.45rem;font-size:clamp(1rem,1.75vw,1.26rem);max-width:27em}
+.hero-credit{position:absolute;right:16px;bottom:12px;margin:0;padding:.24rem .54rem;border:1px solid #f3f7eb60;border-radius:6px;background:#122e25e8;font-size:.83rem}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem .85rem;margin-top:.9rem}
+.button,.quiet{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:.55rem .89rem;border:1px solid transparent;border-radius:8px;font-weight:800;text-decoration:none}
+.button{background:var(--green);color:white}
+.button:hover{background:#174332}
+.button.gold{background:var(--sand);color:#283326}
+.button.gold:hover{background:#ffe8ab}
+.quiet{color:var(--ink);background:var(--paper);border-color:#a9bbac}
+.quiet:hover{background:var(--light)}
+.button[disabled]{opacity:.55;cursor:not-allowed}
+.hero-alt{color:white;font-weight:800;text-underline-offset:4px}
+.home-head{display:flex;align-items:end;justify-content:space-between;gap:.8rem;margin:2.25rem 0 .95rem}
+.home-head p{margin:.22rem 0 0;color:var(--muted)}
+.route-grid,.grid{display:grid;gap:.9rem}
+.route-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.route-card{display:flex;flex-direction:column;align-items:flex-start;gap:.48rem;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--tone);box-shadow:0 3px 0 #dce2d8;padding:1rem 1.05rem;border-radius:10px;text-decoration:none;transition:transform .15s ease}
+.route-card:hover{transform:translateY(-3px)}
+.route-card p{margin:0;color:var(--muted)}
+.route-card small{font-weight:850;font-size:.85rem;color:var(--tone)}
+.route-card .route-state{font-size:.84rem;font-weight:700;color:var(--muted);margin-top:auto;padding-top:.23rem}
+.fern{--tone:#36674a;--wash:#e1ede3}
+.tide{--tone:#276271;--wash:#dfecef}
+.clay{--tone:#a1442b;--wash:#f4e4dc}
+.gold-tone{--tone:#7b571d;--wash:#f5ecd1}
+.warmup{margin-top:1.3rem}
+.footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:.6rem 1.2rem;flex-wrap:wrap;font-size:.87rem;color:var(--muted);margin-top:2.8rem;padding:1.1rem 0 1.9rem}
+.page-banner{background:var(--wash,#e2ebe2);border:1px solid var(--line);border-radius:13px;margin-top:24px;padding:clamp(1.2rem,4.2vw,2.5rem);border-left:6px solid var(--tone,var(--green))}
+.page-banner h1{font-size:clamp(2rem,5.6vw,3.7rem)}
+.page-banner p:last-child{margin:.6rem 0 0;max-width:56rem}
+.step-links{display:flex;flex-wrap:wrap;gap:.38rem .75rem;margin:1rem 0}
+.step-links a{display:inline-flex;align-items:center;min-height:44px;padding:.29rem .68rem;border:1px solid #b7c6b8;background:#f9fbf6;border-radius:7px;font-size:.91rem;font-weight:800;text-decoration:none}
+.step-links a:hover{background:var(--light)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:clamp(1rem,3vw,1.8rem);margin-top:1rem}
+.panel h2 + p{color:var(--muted);max-width:65rem}
+.stage{color:var(--tone,var(--clay));margin-bottom:.28rem;font-size:.87rem;font-weight:850;letter-spacing:.09em}
+.panel details{margin-top:1rem}
+summary{cursor:pointer;font-weight:800;padding:.55rem 0;min-height:44px}
+.note{padding:.8rem 1rem;background:#ecf2e8;border:1px solid #dbe6d8;border-radius:8px}
+.note p:last-child{margin-bottom:0}
+figure{margin:0}
+.source-figure{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#f3f5ec;min-width:0}
+.figure-open{width:100%;border:0;background:#e0e9df;padding:0;display:flex;align-items:center;justify-content:center}
+.figure-open img{height:clamp(182px,27vw,355px);object-fit:contain}
+figcaption{display:flex;justify-content:space-between;align-items:start;gap:.5rem;flex-wrap:wrap;padding:.62rem .75rem;font-weight:800;font-size:.94rem}
+figcaption span{font-size:.85rem;color:var(--muted);font-weight:650}
+.sources{font-size:.87rem;color:var(--muted)}
+.knowledge-card{border:1px solid var(--line);border-radius:9px;background:#f8faf3;padding:.85rem .95rem}
+.knowledge-card p{margin:.38rem 0 .58rem}
+.knowledge-card .sources{display:block;margin-top:.55rem}
+#land-cards>summary{color:#28563c;font-size:1.12rem;text-underline-offset:.25em}
+#land-cards .knowledge-card{padding:clamp(.7rem,2vw,1.1rem)}
+#land-cards .knowledge-card h3{font-size:1.24rem}
+.card-diagram{margin:.7rem 0 .55rem;background:#ebf3e9;border:1px solid #c9d8c9;border-radius:9px;overflow:hidden}
+.card-art svg{display:block;width:100%;height:auto}
+.card-diagram figcaption{display:block;min-height:3.3em;padding:.52rem .68rem;background:#f1f6ec;border-top:1px solid #dbe7d8;font-size:.93rem;color:#254c3d}
+.card-play{color:#234f3d;font-size:.95rem}
+.card-play::before{content:"";display:inline-block;margin-right:.48rem;width:10px;height:12px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+.river-trace{opacity:0;stroke-dasharray:1;stroke-dashoffset:1}
+.is-playing .plate-left{animation:plate-move-left 1.75s ease-in-out}
+.is-playing .plate-right{animation:plate-move-right 1.75s ease-in-out}
+.is-playing .plate-up{animation:plate-rise 1.75s ease-in-out}
+.is-playing .river-trace{animation:river-flow 2.8s ease-in-out}
+@keyframes plate-move-left{0%,100%{transform:translateX(0)}65%{transform:translateX(38px)}}
+@keyframes plate-move-right{0%,100%{transform:translateX(0)}65%{transform:translateX(-38px)}}
+@keyframes plate-rise{0%,18%,100%{transform:translateY(0)}70%{transform:translateY(-16px)}}
+@keyframes river-flow{0%{opacity:1;stroke-dashoffset:1}82%{opacity:1;stroke-dashoffset:0}100%{opacity:0;stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.card-play{display:none}}
+.question-box{border:1px solid var(--line);border-radius:10px;padding:clamp(.7rem,2vw,1.1rem);background:#fcfdf7;margin-top:.85rem;min-width:0}
+fieldset{margin:0;padding:0;min-width:0;border:0}
+legend{padding:0;font-weight:850;color:var(--ink);margin-bottom:.34rem}
+.options{display:grid;gap:.43rem;margin:.55rem 0 .85rem}
+.choice{display:flex;gap:.58rem;align-items:flex-start;min-height:44px;padding:.42rem .59rem;border:1px solid #c6d1c5;border-radius:7px;background:var(--paper);cursor:pointer}
+.choice:has(:checked){background:#e9f0e4;border-color:#8cac95}
+.choice input{margin:.35rem 0 0;width:18px;height:18px;accent-color:var(--green);flex:none}
+.choice-text{min-width:0}
+.choice-text small{display:block;font-size:.87rem;margin-top:.17rem;font-weight:700}
+.choice[data-result=good]{background:#e4f1e2;border-color:#7ba280;color:#245b35}
+.choice[data-result=hint]{background:#fff0e6;border-color:#d49d87;color:#7f3525}
+.live{margin:.55rem 0 0;font-weight:700}
+.live:empty{display:none}
+.live.good{color:#245b35}
+.live.hint{color:#7f3525}
+.wand{gap:.42rem}
+.wand i{font-size:1.12rem;font-style:normal;display:inline-block}
+.wand.cast i{animation:magic .52s ease-out}
+@keyframes magic{50%{transform:rotate(24deg) scale(1.5);filter:brightness(1.25)}}
+.table-frame{max-width:100%;overflow-x:auto;margin:.65rem 0;padding-bottom:.16rem}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{border:1px solid #ccd8cb;padding:.64rem .77rem;vertical-align:top}
+thead{background:#e2ece2}
+tbody th{font-weight:800;width:35%;font-size:.96rem;background:#f8faf4}
+select{max-width:100%;width:100%;border:1px solid #a4b8a6;border-radius:6px;padding:.5rem .65rem;background:#fffefb;color:var(--ink);min-height:44px}
+.tool-table td{width:65%}
+.inline-feedback:not(:empty){display:block;font-size:.91rem;padding-top:.4rem}
+.form-field{display:block;margin-top:.75rem}
+.form-field>span{display:block;font-weight:800;margin-bottom:.25rem}
+textarea,.text-input{display:block;width:100%;background:#fffefb;color:var(--ink);border-radius:7px;border:1px solid #a4b8a6;padding:.57rem .7rem}
+textarea{min-height:100px;resize:vertical}
+.transfer-grid{margin-bottom:1rem}
+.scale{display:grid;gap:.38rem;max-width:40rem}
+.scale label{display:flex;align-items:center;gap:.5rem;min-height:31px}
+progress{accent-color:var(--green);width:100%;height:12px;margin:.6rem 0}
+.quiz-meta{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.9rem;font-weight:800}
+.quiz-result{white-space:pre-line}
+.plan-list{display:grid;gap:.55rem;margin:1rem 0}
+.plan-row{background:#f3f6ec;border-radius:8px;border:1px solid var(--line);padding:.6rem .8rem}
+.plan-row p{margin:.25rem 0 0}
+.print-name{max-width:24rem}
+dialog{border:1px solid var(--line);border-radius:12px;padding:1rem;width:min(960px,96vw);max-height:91vh;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#143025b9}
+dialog form{display:flex;justify-content:end;margin-bottom:.45rem}
+dialog h2{margin-bottom:.55rem;font-size:1.25rem}
+dialog img{object-fit:contain;max-height:72vh;background:#eef3e9}
+dialog p{margin:.4rem 0 0;font-size:.88rem}
+#certificate{display:none}
+@media(max-width:850px){
+  .frame{width:calc(100% - 40px)}.route-grid,.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero{min-height:420px}.bar{gap:12px}
+}
+@media(max-width:575px){
+  .frame{width:calc(100% - 24px)}.bar{display:grid;grid-template-columns:1fr auto;gap:0;min-height:0;padding-top:.55rem}
+  .main-nav{grid-area:2/1/3/3;justify-content:space-between;margin-top:.25rem}.log-link{grid-area:1/2/2/3;padding:.33rem .48rem}.brand-mark{width:36px;height:36px}.brand-mark::after{top:23px}
+  html{scroll-padding-top:112px}
+  .hero{margin-top:13px;min-height:446px;align-items:end}.hero-image{inset:0}.hero-image img{object-position:55% center}
+  .hero::after{background:linear-gradient(0deg,#152f25 0%,#152f25fa 24%,#152f25b5 56%,#152f2518 100%)}
+  .hero-copy{padding:2.8rem 1rem 3.4rem}.hero-credit{font-size:.75rem}
+  .route-grid,.grid.two,.grid.three{grid-template-columns:1fr}.route-card{padding:.72rem .9rem}
+  .home-head{align-items:start;flex-direction:column}.page-banner{margin-top:13px}
+  .tool-table tbody th,.tool-table td{padding:.45rem .39rem}.teacher-table{min-width:610px}
+  th,td{overflow-wrap:anywhere}.figure-open img{height:auto;max-height:315px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+@page{size:A4 landscape;margin:14mm}
+@media print{
+  body.print-certificate>*{display:none!important}
+  body.print-certificate #certificate{display:grid!important;min-height:175mm;place-content:center;text-align:center;gap:.7rem;border:3px double #427a60;padding:20mm;color:#19312a;background:white}
+  #certificate h1{font-size:36pt}#certificate p{font-size:16pt;margin:.26rem}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到學習內容</a>
+<header class="top">
+  <div class="frame bar">
+    <a class="brand" href="#home"><span aria-hidden="true" class="brand-mark"></span><span>山海之間<small>臺灣土地探究站</small></span></a>
+    <nav class="main-nav" aria-label="網站導覽">
+      <a href="#home">探究地圖</a><a href="#quiz">單元檢核</a><a href="#teacher">教師備課</a>
+    </nav>
+    <a class="log-link" href="#log">我的紀錄 <b id="nav-progress">0/4</b></a>
+  </div>
+</header>
+<main id="main" class="frame" tabindex="-1"></main>
+<footer class="frame footer"><span>山海之間｜五年級社會探究</span><span>教材依據　翰林版五上社會第四單元〈土地的利用與變遷〉</span></footer>
+<dialog id="figure-dialog" aria-labelledby="figure-title"><form method="dialog"><button class="quiet" aria-label="關閉大圖">關閉</button></form><h2 id="figure-title"></h2><img id="figure-image" alt=""><p id="figure-credit"></p></dialog>
+<section id="certificate" aria-label="探究證書"></section>
+<script>
+'use strict';
+const diagramColors = { ink:'#20453a', outline:'#23676b', water:'#77bac9', land:'#99b77e', sky:'#e9f5ee' };
+
+function label(x,y,text,size=19,color=diagramColors.ink) {
+  return '<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="'+size+'" font-weight="750" fill="'+color+'">'+text+'</text>';
+}
+
+function arrow(x1,y1,x2,y2,color='#1b6079',className='') {
+  const angle = Math.atan2(y2-y1,x2-x1) * 180 / Math.PI;
+  return '<g class="'+className+'"><path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" fill="none" stroke="'+color+'" stroke-width="3.5" stroke-linecap="round"/><path d="M0 0l-12-6v12z" transform="translate('+x2+' '+y2+') rotate('+angle+')" fill="'+color+'"/></g>';
+}
+
+function sketch(content) {
+  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 224" font-family="PingFang TC, Microsoft JhengHei, Noto Sans TC, sans-serif"><rect width="480" height="224" fill="#edf5ec"/>'+content+'</svg>';
+}
+
+function tree(x,y,size=1) {
+  return '<g transform="translate('+x+' '+y+') scale('+size+')"><path d="M0 0v-16" stroke="#64482b" stroke-width="3"/><path d="M-12-9 0-34 12-9z" fill="#32654d"/><path d="M-10-18 0-39 10-18z" fill="#4b8054"/></g>';
+}
+
+function building(x,y,color='#ffe5a5',scale=1) {
+  return '<g transform="translate('+x+' '+y+') scale('+scale+')"><path d="M-12 0v-21h24V0z" fill="'+color+'" stroke="#55776b" stroke-width="1.5"/><path d="M-16-20 0-33 16-20z" fill="#a14f36"/><path d="M-2 0v-10h5V0z" fill="#548383"/></g>';
+}
+
+function boat(x,y) {
+  return '<g transform="translate('+x+' '+y+')"><path d="M-17 0h34l-6 8h-22z" fill="#853f28"/><path d="M0-18v17m1-17 10 13H1z" fill="#fff4ce" stroke="#476b67" stroke-width="1.5"/></g>';
+}
+
+function fields(x,y,scale=1) {
+  return '<g transform="translate('+x+' '+y+') scale('+scale+')"><path d="M-44 16-30-8h63l16 24z" fill="#dadd89" stroke="#516a4e" stroke-width="1.5"/><path d="M-30 0h65m-72 8h77M-14-8l-7 24M2-8v24m17-24 8 24" stroke="#6f844e" stroke-width="1.8"/></g>';
+}
+
+const plateArt = sketch(
+  '<rect x="0" y="112" width="480" height="87" fill="#a9d0db"/><path d="M0 112h480" stroke="#6596aa" stroke-dasharray="6 5" stroke-width="2"/>'+
+  '<path d="M8 139h150l55-19 29 9-28 30-70 25H8z" fill="#b9825e"/><path d="M472 139H320l-57-23-26 6 11 37 74 25h150z" fill="#ddac75"/>'+
+  '<path d="M154 132l46-38 22-13 12 4 24-46 35 52 32 41-38 26-69 9z" fill="#73a180"/><path d="M220 152l38-113 35 52 32 41-38 26z" fill="#507d68"/>'+
+  arrow(97,157,185,157,'#773e29','plate-left')+arrow(385,157,297,157,'#773e29','plate-right')+
+  arrow(247,122,247,68,'#164e40','plate-up')+
+  label(367,103,'海面',17,'#24566b')+label(258,28,'地表隆起',19)+label(92,210,'歐亞板塊',19)+label(382,210,'菲律賓海板塊',19)
+);
+
+const riverLine = 'M123 108Q138 128 166 133T218 151Q246 169 278 168T342 176Q379 196 426 172';
+const riverArt = sketch(
+  '<path d="M0 133 71 70l17 17 32-42 58 73 38 13v65H0z" fill="#6b9b7b"/><path d="M0 153 104 109l31 13 29-13 34 25 30-6 61 40 70-8 75 4v32H0z" fill="#a1bc82"/>'+
+  '<path d="M258 165q42-12 80 1l75 6v24H249z" fill="#dce0a4"/><path d="M415 124h65v72h-65q13-17-1-34z" fill="#a9d0db"/>'+
+  tree(56,143,.75)+tree(81,139,.65)+tree(108,145,.6)+fields(333,174,.58)+
+  '<path d="'+riverLine+'" fill="none" stroke="#eaf9ff" stroke-width="15" stroke-linecap="round"/><path d="'+riverLine+'" fill="none" stroke="#4e9fb4" stroke-width="9" stroke-linecap="round"/><path d="'+riverLine+'" class="river-trace" pathLength="1" fill="none" stroke="#1d5f7d" stroke-width="10" stroke-linecap="round"/>'+
+  label(99,27,'山地',23)+label(111,215,'上游')+label(220,215,'中游')+label(333,215,'下游')+label(445,110,'海洋')+arrow(157,207,176,207)+arrow(263,207,282,207)
+);
+
+const hillArt = sketch(
+  '<path d="M240 24v177" stroke="#adbbab" stroke-dasharray="5 5" stroke-width="2"/>'+
+  '<path d="M4 166q36-17 60-47 28-35 55-22l89 67 29 13v12H4z" fill="#a2bb79"/>'+
+  '<g fill="none" stroke="#347055" stroke-width="5" stroke-linecap="round"><path d="M40 150q51-39 92-27m-69 42q50-33 93-24m-61 35q47-23 85-13"/></g>'+
+  '<path d="M248 170l27-49 19-26h116l40 74 30 4v16H248z" fill="#d2ba82"/><path d="M294 95h116l-9 21H281z" fill="#a4bf85"/><ellipse cx="344" cy="106" rx="34" ry="11" fill="#448ca3"/>'+
+  '<path d="M317 70q18 0 25-18 13 12 21 10 11 0 21 8z" fill="#bcd8db"/>'+
+  arrow(342,73,342,97,'#1b6079','rain-arrow')+arrow(141,111,166,130,'#376c73','rain-arrow')+
+  label(118,51,'北埔丘陵',22)+label(365,45,'桃園台地',22)+label(116,214,'坡地排水 → 種茶',18)+label(359,214,'埤塘存雨 → 灌溉',18)
+);
+
+const basinArt = sketch(
+  '<path d="M240 20v179" stroke="#adbbab" stroke-dasharray="5 5" stroke-width="2"/><path d="M0 152l46-72 47 58 49 2 51-62 47 75v37H0z" fill="#a0b583"/>'+
+  '<path d="M47 148q50-16 81 5t86 10" fill="none" stroke="#4e9fb4" stroke-width="12"/>'+
+  building(98,129)+building(125,134,'#ffdda1',.8)+boat(134,151)+
+  '<path d="M247 154q38-13 67-13h166v49H247z" fill="#b6c785"/><path d="M264 172q52 0 81-12t116 9" fill="none" stroke="#4e9fb4" stroke-width="8"/>'+
+  fields(333,141,.72)+tree(408,145,1.08)+tree(435,141,.88)+
+  '<g fill="#b34734"><circle cx="404" cy="127" r="3.3"/><circle cx="414" cy="121" r="3.3"/><circle cx="436" cy="123" r="3.3"/></g>'+
+  label(119,50,'臺北盆地',22)+label(360,50,'屏東平原',22)+label(120,214,'淡水河 → 河運交易',18)+label(358,214,'地平水足 → 耕作',18)
+);
+
+const pondArt = sketch(
+  '<path d="M160 22v177m160-177v177" stroke="#adbbab" stroke-dasharray="5 5" stroke-width="2"/>'+
+  '<path d="M0 136 25 117h116l19 19v38H0zm161 0 24-19h109l26 19v38H161zm160 0 24-19h109l26 19v38H321z" fill="#a6bf85"/>'+
+  '<ellipse cx="61" cy="127" rx="36" ry="10" fill="#438ca3"/><ellipse cx="386" cy="129" rx="31" ry="10" fill="#438ca3"/>'+
+  arrow(60,78,60,112)+fields(113,145,.65)+building(224,140)+building(262,151,'#f6ce90',1.14)+tree(421,141)+tree(447,146,.72)+
+  label(80,52,'早期',22)+label(241,52,'後來',22)+label(400,52,'有些保留下來',19)+
+  label(80,201,'蓄水灌溉',18)+label(241,201,'有些被填平',18)+label(400,201,'成為生態公園',18)
+);
+
+const mapArt = sketch(
+  '<path d="M273 16q10 7 5 21l-18 39-14 43-27 25-15 55-12-9-7-32-27-22 2-26 19-30 27-36 40-31z" fill="#bdd09c" stroke="#426d5b" stroke-width="2.2"/>'+
+  '<path d="M267 28q8 20-12 58l-13 31-26 24-15 42-10-31-1-31 20-35 21-40z" fill="#6f9b78"/>'+
+  '<path d="M246 53q-14-10-29-5l-18-3m39 47q-25 4-39 2l-20-3m40 35q-13 2-25 22l-17 1" stroke="#237d99" stroke-width="4" fill="none" stroke-linecap="round"/>'+
+  '<path d="M122 43h74m-74 47h55m-55 58h52" stroke="#516966" stroke-width="1.5" stroke-dasharray="4 3"/>'+
+  label(91,49,'淡水河',18)+label(91,95,'濁水溪',18)+label(91,153,'高屏溪',18)+
+  '<rect x="315" y="76" width="124" height="94" rx="8" fill="#fcfdf7" stroke="#b8c8b6"/>'+
+  label(377,99,'圖例',18)+'<path d="M331 120h20" stroke="#237d99" stroke-width="4"/><rect x="331" y="138" width="20" height="14" rx="3" fill="#6f9b78"/>'+
+  label(385,126,'河川',16)+label(385,151,'山地',16)+label(273,211,'位置概略示意',15)
+);
+
+const lagoonArt = sketch(
+  '<rect width="480" height="224" fill="#a9d0db"/><path d="M0 0h208q-22 43-1 79t-15 145H0z" fill="#aac18e"/>'+
+  '<path d="M215 0q-39 58-16 104t-8 120h105q9-65-9-129T291 0z" fill="#7dbdc4"/>'+
+  '<path d="M299 21q-36 55-15 112t-8 72l41-14q15-49-9-94t6-66z" fill="#e4bd78" stroke="#94734a" stroke-width="2"/>'+
+  '<g fill="#8dc8ce" stroke="#416b65" stroke-width="2"><rect x="34" y="49" width="62" height="36"/><rect x="102" y="49" width="62" height="36"/><rect x="34" y="93" width="62" height="36"/><rect x="102" y="93" width="62" height="36"/></g>'+
+  label(100,157,'魚塭',21)+label(237,113,'潟湖',19)+label(326,170,'沙洲',19)+label(397,92,'外海',21)
+);
+
+const bayArt = sketch(
+  '<rect width="480" height="224" fill="#a9d0db"/><path d="M0 0h327q-9 31-83 52-64 20-62 65 7 36 76 26l92-6c-11 47-72 56-104 80H0z" fill="#a3b982" stroke="#648968" stroke-width="2"/>'+
+  '<path d="M191 99l40-2 24-15m-61 18v22" fill="none" stroke="#8e6b46" stroke-width="7"/>'+
+  boat(232,120)+boat(262,103)+label(106,118,'港口',23)+label(263,72,'海灣',22)+label(380,172,'岬角',22)+label(409,69,'外海',22)+
+  arrow(139,111,184,106,'#476656')+arrow(368,163,340,145,'#476656')
+);
+
+const cliffArt = sketch(
+  '<rect width="480" height="224" fill="#b8d8df"/><path d="M0 26 114 17l65 34 66-29 34 69-61 59-68 19-150 7z" fill="#7eac89"/>'+
+  '<path d="M0 140q120-36 215-65l64 16-61 59-68 19-150 7z" fill="#a5a487"/><path d="M0 156q119-14 241-47m-241 37q125-25 251-65" stroke="#526e67" fill="none" stroke-width="3"/>'+
+  label(159,54,'陡峭山坡',22)+label(371,121,'外海',22)+arrow(275,175,188,131)+label(289,202,'公路與鐵路',19)
+);
+
+const lushanArt = sketch(
+  '<path d="M160 23v175m160-175v175" stroke="#a5baaa" stroke-dasharray="5 5" stroke-width="2"/>'+
+  '<path d="M0 125l34-42 33 37 52 9 41-35v83H0zm161 0 33-42 33 37 52 9 41-35v83H161zm160 4 37-20 41 23 48-20 33 18v47H321z" fill="#9db483"/>'+
+  '<path d="M62 168h63" stroke="#559eb1" stroke-width="6"/><path d="M175 156q74-17 127 4l8 15H168z" fill="#559eb1"/>'+
+  building(85,159,'#ffda9f',.83)+building(110,171,'#ffda9f',.7)+
+  '<g transform="rotate(-19 230 150)">'+building(230,159,'#ffda9f',.86)+'</g>'+
+  building(380,166,'#ffda9f',.95)+building(415,161,'#ffda9f',1.02)+
+  label(80,56,'沿溪開發',20)+label(240,56,'溪水暴漲',20)+label(400,56,'輔導遷移',20)+
+  label(80,202,'溫泉飯店',18)+label(240,202,'部分建物受損',18)+label(400,202,'埔里福興農場',18)
+);
+
+const rivercareArt = sketch(
+  '<path d="M160 24v177m160-177v177" stroke="#a5baaa" stroke-dasharray="5 5" stroke-width="2"/>'+
+  '<path d="M0 152h160v30H0z" fill="#7cb6bf"/><path d="M161 153h159v29H161z" fill="#858c71"/><path d="M321 153h159v29H321z" fill="#68aebf"/>'+
+  building(33,153)+building(70,152)+boat(105,165)+
+  '<path d="M200 154v-36h57v36zm48-26V94h12v47" fill="#aa9577"/><path d="M240 158v9h47" fill="none" stroke="#6b674f" stroke-width="6"/>'+
+  tree(353,152)+tree(427,152)+boat(392,162)+ '<path d="M336 148h126" stroke="#a5593b" stroke-width="3" stroke-dasharray="5 4"/>'+
+  label(80,54,'城市發展',20)+label(240,54,'汙水流入',20)+label(400,54,'整治河岸',20)+
+  label(80,207,'沿河生活',18)+label(240,207,'生活及工業廢水',17)+label(400,207,'汙水處理與步道',17)
+);
+
+const heroArt = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9e7b8"/><stop offset="1" stop-color="#82b8a9"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#377e82"/><stop offset="1" stop-color="#0b515b"/></linearGradient></defs>'+
+  '<path d="M0 0h800v540H0z" fill="url(#sky)"/><circle cx="663" cy="115" r="54" fill="#f4da8f"/><path d="M0 287 81 151l76 59 91-110 99 93 87-95 77 71 67 61 106 51 116 6v253H0z" fill="#628d78"/>'+
+  '<path d="M0 342l95-88 69 41 99-101 122 85 127-63 131 87 157 14v223H0z" fill="#3e7863"/>'+
+  '<path d="M418 293q115-30 177-10t205-8v265H280z" fill="url(#sea)"/><path d="M0 364q136-95 265-44t277-19q-7 51-59 84t-56 86l-22 69H0z" fill="#47774d"/>'+
+  '<path d="M0 410q154-83 266-35t254-46m-520 119q135-65 257-27t235-54m-492 124q150-64 258-24t194-61" fill="none" stroke="#91ad72" stroke-width="7"/>'+
+  '<path d="M605 353q45-14 110-1m-180 62q71-18 131-5m-111 45q38-12 105-8m-146 59q96-22 178-9" fill="none" stroke="#abd0c1" stroke-opacity=".67" stroke-width="3" stroke-linecap="round"/></svg>';
+
+const mediaSvg = {
+  'hero.jpg':heroArt, 'plates.jpg':plateArt, 'river.jpg':riverArt, 'map.jpg':mapArt,
+  'pond.jpg':pondArt, 'lagoon.jpg':lagoonArt, 'bay.jpg':bayArt, 'cliff.jpg':cliffArt,
+  'lushan.jpg':lushanArt, 'rivercare.jpg':rivercareArt,
+};
+const imageData = Object.fromEntries(Object.entries(mediaSvg).map(([file,svg])=>
+  [file,'data:image/svg+xml,'+encodeURIComponent(svg)]));
+const landCardArt = [
+  {art:plateArt, label:'歐亞板塊與菲律賓海板塊互相推擠，地表逐漸隆起。', caption:'看兩個向內的箭頭。地表受到長期推擠，慢慢隆起。', play:'播放板塊推擠'},
+  {art:riverArt, label:'河水從山地上游往低處流，經過中游、下游，流入大海。', caption:'沿著藍線看河水入海。太平山也有變化，從林場轉為森林遊樂區。', play:'播放河水入海'},
+  {art:hillArt, label:'北埔丘陵利用坡地排水種茶。桃園台地挖埤塘，把雨水存起來灌溉。', caption:'同樣需要用水，北埔利用坡地排水，桃園用埤塘留住雨水。'},
+  {art:basinArt, label:'臺北盆地的早期市街利用淡水河運輸與交易。屏東平原土地平坦，水源充足，適合耕作。', caption:'比一比地形。盆地四周較高，平原則有大片低平的土地。'},
+];
+
+function cardIllustration(index) {
+  const {art,label,caption,play} = landCardArt[index];
+  return '<figure class="card-diagram"><div class="card-art" role="img" aria-label="'+label+'">'+art.replace('<svg ', '<svg aria-hidden="true" focusable="false" ')+
+    '</div><figcaption>'+caption+'</figcaption></figure>'+
+    (play ? '<button class="quiet card-play" type="button" data-card-play>'+play+'</button>' : '');
+}
+const lessons = [
+  {
+    id: 'land', number: '第一站', tab: '地形與生活', nav: '地形與生活', pages: '78–85', color: 'fern',
+    question: '人們如何順著地形，創造需要的生活空間？',
+    detail: '循著河流讀地形，找出土地如何被使用。',
+    scene: '你是地景調查員，今天要從山裡走到海邊。一路上可能經過茶園、埤塘和市場。這些設施為什麼出現在不同地方？',
+    prediction: ['地形與水源會影響選擇', '只有人口多寡會影響選擇', '我想看圖再判斷'],
+    rethink: '讀完課本圖，再回頭看看你的想法。除了地形，水源、交通與人們的需求也會影響選擇。',
+    how: '先看河川圖的圖例（課本 p.80），沿著圖上的上游、中游、下游讀圖。接著看桃園埤塘變遷圖（課本 p.83），找出人們怎麼處理取水問題。',
+    figures: ['map','river','pond'],
+    extras: ['plates'],
+    cards: [
+      ['島嶼怎麼形成？','歐亞板塊與菲律賓海板塊長期推擠，臺灣逐漸隆起。今天推擠仍在進行，雨水與河水也持續侵蝕地表。','78–79'],
+      ['山地和河川','許多河川發源於山地，流經不同地形後入海。受狹長島形和陡坡影響，許多河川短、水流快。宜蘭太平山由林場轉為森林遊樂區，也和保育觀念及政策改變有關。','80–81'],
+      ['丘陵和台地','丘陵的起伏與排水條件有利北埔種茶。台地頂部平坦，但地勢較高、取水不易，桃園居民挖埤塘儲存雨水。','82–83'],
+      ['盆地和平原','臺北盆地中間低平，淡水河提供早期交通與交易條件。屏東平原地勢平坦、水源充足，農業從稻米、甘蔗發展到多種熱帶水果。','84–85'],
+    ],
+    evidence: {
+      prompt: '這些說法中，哪三項得到 p.80 圖和 p.83 圖文的支持？',
+      options: [
+        ['圖中的河川上游位在山地。',true,'沿著圖上的河道回到發源端，可看到「山地」與「河川上游」。'],
+        ['圖中的下游往較低平的地方流。',true,'「河川下游」標在靠近平原的位置。'],
+        ['桃園居民用埤塘儲水灌溉。',true,'變遷圖最左邊標出埤塘早期的用途是蓄水灌溉。'],
+        ['每一條河都一定先通過盆地，再流經平原。',false,'p.80 示意圖畫出可能的地形，無法證明所有河流都經過相同地形。'],
+        ['圖顯示現在所有埤塘都還在灌溉。',false,'p.83 也提到有些埤塘被填平，有些被保留作生態公園。'],
+      ]
+    },
+    tool: {
+      name:'條件與用途配對', intro:'讀左欄的地形與條件，選出人們採取的利用方式。',
+      columns:['地形與條件','人們的利用方式'],
+      options:['挖埤塘存雨水','利用河運形成交易市街','開闢坡地茶園','選種蓮霧等熱帶水果','轉型發展森林遊憩'],
+      rows:[
+        ['桃園台地｜平坦但取水不易',0,'埤塘可以把下雨時的水留下來。'],
+        ['北埔丘陵｜坡地排水較好',2,'北埔居民利用坡地排水條件種茶。'],
+        ['臺北盆地｜淡水河流經低平地區',1,'早期河運連接交易，人們沿河發展市街。'],
+        ['屏東平原｜地平、水足、氣候炎熱',3,'農業轉型時，炎熱氣候有利栽培熱帶水果。'],
+        ['宜蘭太平山｜有森林，保育觀念逐漸受到重視',4,'太平山從林木採伐轉為兼顧保育的森林遊憩。'],
+      ]
+    },
+    tasks:[
+      ['山地隆起，為何不會一直明顯變高？',['所有板塊都停止移動','板塊仍推擠，侵蝕也一直在作用','只要下雨，板塊就停止推擠'],1,'隆起和侵蝕可以同時發生。山脈仍受推擠，也受到風雨和河水侵蝕。','78–79','形成與變遷'],
+      ['太平山從林場轉為森林遊樂區。哪項說法最合理？',['森林轉型一定是因為河水變少','地形改變後山地變成了平原','使用方式會隨政策及對森林的看法而改變'],2,'森林仍在，人們對它的需求與保育觀念改變了。','81','土地利用'],
+      ['北埔丘陵和桃園台地有哪些共同點？',['居民都依地形或水源條件調整做法','兩地都靠天然良港發展茶業','居民只能採用一種方式使用土地'],0,'北埔用坡地種茶，桃園用埤塘存雨，都是因應地方條件的例子。','82–83','土地利用'],
+    ],
+    scenario:['學校旁有一塊地面平坦、地勢高、取水不便的菜園。你會先試哪一種做法？',['沿用山坡茶園的做法，把平地全挖成陡坡','規劃集雨儲水，並觀察存水是否夠澆菜','挖深溝把下雨時的水全部排走'],1,'園地平坦卻缺水，可借用埤塘的蓄水想法，再觀察水量是否符合需求。','83','土地利用']
+  },
+  {
+    id: 'coast', number:'第二站', tab:'海岸與產業', nav:'海岸與產業', pages:'86–89', color:'tide',
+    question:'同樣靠海，為什麼各地發展出不同的用途？',
+    detail:'把海岸圖放在一起，比一比港灣、潟湖與海崖。',
+    scene:'四張海岸明信片送到班上。有人想找養蚵地點，有人要找船能避風的港灣。你會先看圖上的哪些線索？',
+    prediction:['海岸的形狀與水域條件','明信片的顏色','我想看圖再判斷'],
+    rethink:'地形是重要線索，也要想想風浪、水溫、交通與人們想做的事。',
+    how:'先在七股示意圖找沙洲、潟湖和魚塭，再在北部海岸圖找岬角與海灣（課本 p.86–87）。沿著兩張圖的海陸交界，用手指比出形狀。',
+    figures:['lagoon','bay'],
+    extras:['cliff'],
+    cards:[
+      ['西部沙岸','西部有些河口堆積泥沙，形成沙洲。沙洲隔出的水域可形成潟湖，七股、北門一帶可見養殖活動。','86'],
+      ['北部岬灣','北部部分海岸曲折，突出的是岬角，凹入的是海灣。部分海灣具遮蔽條件，可發展為港口，例如深澳漁港。','87'],
+      ['東部陡峭海岸','東部有陡峭海岸，清水斷崖可以看出岸邊坡地很陡。交通和聚落發展也受山脈阻隔影響。花蓮豐濱有人利用沿岸被抬升的階地開墾梯田。','88'],
+      ['南部珊瑚礁海岸','南部溫暖、乾淨的海水有利珊瑚生長。珊瑚礁景觀適合生態觀察，也需要遊憩規劃與保護。','88–89'],
+    ],
+    evidence:{
+      prompt:'哪三項說法可以用七股與北部海岸兩張圖查證？',
+      options:[
+        ['七股圖的潟湖和外海之間隔著沙洲。',true,'找出沙洲細長的形狀，並對照它和潟湖的相對位置。'],
+        ['北部海岸圖的海灣向陸地凹入。',true,'沿圖中的海陸邊界看，海灣是海水伸入陸地處。'],
+        ['七股圖標出了魚塭，顯示有人利用岸邊空間養殖。',true,'看帶有規則邊界的水池，再對照「魚塭」標籤。'],
+        ['北部所有海灣的水深都適合大型船隻。',false,'圖片呈現海岸形狀。判斷船隻能否進港，還需要水深等資料。'],
+        ['兩張圖的海岸線是完全相同的形狀。',false,'七股圖可見細長沙洲，北部海岸圖可見凹入的海灣與突出的岬角。'],
+      ]
+    },
+    tool:{
+      name:'四種海岸交叉比對表',intro:'先讀地形證據，再判斷哪一種活動有這個條件支持。',
+      columns:['區域與地形證據','可以支持的利用方式'],
+      options:['有遮蔽的海灣發展港口','安排珊瑚礁生態解說','在適合的水域養蚵','利用沿岸階地開墾梯田'],
+      rows:[
+        ['西部｜沙洲隔出較平靜的潟湖',2,'潟湖的水域條件可支持養殖，仍要看水質等資料。'],
+        ['北部｜曲折海岸有凹入的海灣',0,'部分海灣能遮蔽風浪，有發展港口的條件。'],
+        ['東部｜部分海岸陡峭，也有沿岸階地',3,'花蓮豐濱的例子是在海岸階地上使用土地。'],
+        ['南部｜溫暖乾淨的海水、珊瑚礁',1,'觀察獨特景觀可搭配遊客管理和生態保育。'],
+      ]
+    },
+    tasks:[
+      ['讀 p.86。如果沙洲改變位置，想了解養殖可能受到什麼影響，應優先查哪項資料？',['沙洲教科書的印刷日期','潟湖與外海的連通方式和水質','市區道路的速限'],1,'沙洲的位置可能改變外海和潟湖交換的條件。','86','海岸推論'],
+      ['p.87 的灣澳能支持哪一種推論？',['所有港口一定要建在突出的岬角','只要海灣向內凹，所有船都能靠岸','有遮蔽的海灣可作為發展港口的候選地'],2,'地形先支持「可考慮」，仍要看水深、風浪與航行路線。','87','海岸推論'],
+      ['兩處都在海邊，七股與清水斷崖有哪些不同？',['七股可見沙洲、潟湖；清水斷崖可見陡峭海崖','兩處都以珊瑚礁海岸為主','兩處地形相同，只是拍攝季節不同'],0,'比較時要說出圖中的形狀與位置線索。','86、88','海岸推論'],
+    ],
+    scenario:['班級要規劃南部礁岸校外教學，哪個做法最能兼顧體驗與保育？',['約好走同一片淺水珊瑚，集中隊伍','採預約小組導覽，依規定在適合區域觀察','請每個人帶一小塊珊瑚當成果'],1,'規劃人數和活動範圍，讓學生能觀察，也能降低對珊瑚的干擾。','88–89','永續選擇']
+  },
+  {
+    id: 'future', number:'第三站', tab:'開發與保育', nav:'開發與保育', pages:'90–93', color:'clay',
+    question:'土地有用，也有風險，我們如何做決定？',
+    detail:'讀懂變遷的原因，試著兼顧生活與環境。',
+    scene:'一個溫泉區原本為居民帶來工作。颱風後溪水暴漲，部分飯店受損。接下來大家要考慮原地修復，或到其他地方重建。決定以前，你想查什麼？',
+    prediction:['坡地與溪流的風險資料','只看飯店去年有多少客人','我想看資料再判斷'],
+    rethink:'同時認識工作的需要、溪流與坡地的風險，以及方案對環境和居民的影響。',
+    how:'看廬山和愛河的變遷示意圖（課本 p.90、92）。先說出圖中看見的變化，再讀圖說找可能原因。',
+    figures:['lushan','rivercare'],
+    extras:[],
+    cards:[
+      ['廬山溫泉區','溪流兩側曾聚集溫泉飯店。辛樂克颱風帶來暴雨，塔羅灣溪暴漲；後續調查發現地層滑動，因此規劃輔導遷移到埔里。','90'],
+      ['超抽地下水','農業和養殖都有用水需求。有些地方過度抽取地下水，使地表下陷。改種較省水的作物，有助減少抽水需求。','91'],
+      ['愛河整治','城市人口、工廠增加，生活汙水和工業廢水曾使愛河汙染。建汙水下水道並改善河岸，能同時處理汙染來源與使用需求。','92'],
+      ['海岸保育','垃圾、過度開發和過多人工設施都可能改變海岸。減塑、妥善清運與海岸整體規劃，分別從日常行動和公共措施著手。','93'],
+    ],
+    evidence:{
+      prompt:'哪三項推論有 p.90 廬山和 p.92 愛河的圖文支持？',
+      options:[
+        ['廬山溪水暴漲使溪旁建物受損。',true,'圖中可見溪流旁受損的建物，p.90 圖說說明事件經過。'],
+        ['地層滑動屬於評估飯店是否遷移的重要線索。',true,'p.90 的文字說明調查結果與遷移規劃有關。'],
+        ['愛河整治有處理汙水來源，也改善河岸空間。',true,'p.92 的整治圖與文字提供汙水下水道及親水環境兩種措施。'],
+        ['知道哪些建物受損，就能算出過去飯店每年的遊客量。',false,'示意圖能提供位置和受損線索，歷年遊客量需要另外查證。'],
+        ['兩個案例都只要靠一次清理垃圾就能解決。',false,'廬山需要評估水土與遷移，愛河需要長期處理汙水來源。'],
+      ]
+    },
+    tool:{
+      name:'原因、影響與回應',intro:'找出每個問題的成因和影響，再選能處理問題的做法。',
+      columns:['原因及影響','可以採取的回應'],
+      options:['建設汙水下水道並確實處理廢水','評估較安全的地點，協助業者轉型或遷移','減少一次性用品，增加垃圾清運與管理','採用較省水的耕作方式，減少抽取地下水'],
+      rows:[
+        ['溪水暴漲，且有地層滑動風險',1,'評估較安全的地點，可以減少人員、建物持續暴露在風險中。'],
+        ['農漁業用水需求大，超抽地下水易造成地層下陷',3,'降低抽水需求，才能從成因著手。'],
+        ['城市發展，生活汙水或工業廢水進入河川',0,'把廢水收集並處理，才能減少汙染流入河川。'],
+        ['海岸遊客增加，廢棄物可能進入海域',2,'一面減少垃圾來源，一面維持清運和管理。'],
+      ]
+    },
+    tasks:[
+      ['看到一次土石流照片，想判斷哪一塊地適合重建，還要查什麼？',['坡度、溪水變化及地層調查','飯店的外牆顏色','照片拍攝者的相機品牌'],0,'照片提供線索，重建還要用地形和風險資料支持。','90','風險與證據'],
+      ['地層下陷和超抽地下水有關，哪項做法能從原因著手？',['把下陷的路面漆亮','把井打更深，再抽更多水','尋找較省水的生產方式並減少抽水量'],2,'減少抽水直接回應造成下陷的原因之一。','91','風險與證據'],
+      ['愛河整治除了設公園，為什麼還需要汙水下水道？',['可以讓河川不再流動','可以收集並處理汙水，減少汙水流入河裡','可以讓工廠增加排放'],1,'公園改善使用空間。汙水下水道與廢水處理可以回應汙染來源。','92','永續選擇'],
+    ],
+    scenario:['遊客想親近河邊、居民擔心噪音與垃圾。你會支持哪個方案先試行？',['只由遊客決定，忽略居民的影響','用規劃步道與開放時段試辦，再紀錄垃圾量並聽居民意見','先把所有河岸蓋滿商店，再看有沒有問題'],1,'把開放方式、影響與檢查方法一起規劃，才能看出方案需要怎麼調整。','92–93','永續選擇']
+  },
+];
+
+const visuals = {
+  river: ['river.jpg','河川與多元地形示意','80','河川從山地往低平的地方流經上游、中游、下游，再流入海洋。'],
+  map: ['map.jpg','主要河川與地形圖例','80','臺灣圖上標有淡水河、濁水溪與高屏溪，圖例用藍線表示河川、深綠色表示山地。'],
+  pond: ['pond.jpg','桃園台地的埤塘變遷','83','三張圖呈現台地的蓄水設施、埤塘填平與後來的保護行動。'],
+  plates: ['plates.jpg','臺灣周邊的板塊推擠','78','歐亞板塊和菲律賓海板塊相向推擠，讓地表逐漸隆起。'],
+  lagoon: ['lagoon.jpg','七股沙洲與潟湖','86','俯視示意圖標出沙洲、潟湖與魚塭。沙洲是外海和潟湖之間狹長的陸地。'],
+  bay: ['bay.jpg','北部岬角、海灣與港口','87','俯視示意圖標出凹入的海灣、伸入海裡的岬角及灣內的港口。'],
+  cliff: ['cliff.jpg','花蓮清水斷崖','88','陡峭山坡緊鄰海面，山坡底部附近標示公路與鐵路。'],
+  lushan: ['lushan.jpg','廬山溫泉區的開發與風險','90','變遷示意圖依序呈現沿溪開發、豪雨災損和輔導遷移。'],
+  rivercare: ['rivercare.jpg','高雄愛河的變遷','92','三張圖依序呈現愛河早期城市景觀、汙染時期與整治後的河岸。'],
+};
+const warmups = [
+  ['圖上有顏色、符號和文字。想先弄懂它們代表什麼，去哪裡找？',['圖例','頁碼','課文最後一行'],0,'圖例說明各種顏色和符號表示什麼。','80','讀圖'],
+  ['溪流從較高的山地流向海邊。哪裡比較接近河流的發源地？',['下游','上游','出海口'],1,'上游比較靠近河流的發源地。','80','讀圖'],
+];
+const quiz = [
+  ['外力侵蝕和板塊推擠如何共同影響地表？',['兩種作用都只會讓山變高','板塊可使山地隆起，侵蝕會改變並削低地表','受到侵蝕後板塊會停止移動'],1,'推擠與侵蝕可以同時發生。','78–79','地形與土地利用'],
+  ['p.80 示意圖中，要從哪處開始找河流發源的線索？',['山地和上游','河口和魚塭','工業區和海灣'],0,'地圖上的上游靠近山地。','80','地形與土地利用'],
+  ['兩地都適合農業。為什麼桃園台地常見埤塘？',['台地有天然良港','台地有溫暖海水','台地平坦但取水不易，需要儲水'],2,'埤塘回應的是灌溉和取水的需求。','83','地形與土地利用'],
+  ['哪組證據最能解釋臺北盆地早期沿河發展市街？',['階地有坡度、夏天常下雨','淡水河可通航、河岸可交易','海蝕洞深、外海水溫高'],1,'河運和沿岸交易能解釋早期市街的位置。','84','地形與土地利用'],
+  ['屏東農民由甘蔗改種熱帶水果，可用哪兩種資料解釋？',['製糖業的變化及當地氣候','板塊邊界及北部港口','當地店家招牌的顏色及道路名稱'],0,'產業需求改變，加上當地炎熱的氣候支持轉種。','85','地形與土地利用'],
+  ['在七股圖上，沙洲與潟湖有什麼位置關係？',['沙洲位於山峰上','潟湖把沙洲和山峰圈在一起','沙洲把一片海水與外海部分隔開'],2,'圖上可見沙洲一側是外海，另一側是潟湖。','86','海岸與產業'],
+  ['兩地都考慮規劃港口。只知道甲地海灣凹入，乙地為筆直陡崖，較合理的下一步是？',['先調查甲灣的水深和風浪，再判斷是否適合靠泊','只要甲灣凹入就直接施工','乙地海岸高，所以水域肯定最平靜'],0,'海灣的形狀可初步支持選址，還需要水深和風浪等資料。','87–88','海岸與產業'],
+  ['哪一組條件最能解釋臺灣南部的珊瑚礁景觀？',['高山遮住日光、有冷冽海水','溫暖乾淨的海水適合珊瑚生長','河口有大量泥沙完全遮光'],1,'教材以水溫與水質說明珊瑚生長條件。','88','海岸與產業'],
+  ['把「北部海灣能發展港口」和「西部潟湖能發展養殖」放在一起，可以歸納什麼？',['每個海邊都只能做一種活動','人可以忽略當地的自然條件','不同海岸的條件會影響適合的活動'],2,'跨案例比較，能看出自然條件與生活選擇的關聯。','86–87','海岸與產業'],
+  ['海岸研究要查遊客是否干擾珊瑚。哪種資料最接近要回答的問題？',['不同遊客量的時段，以及同一水域的珊瑚受損紀錄','同學最喜歡的海岸顏色','北部海灣的港口名稱'],0,'在相同地點比較遊客量與受損情形，才有機會找出兩者關聯。','88–89','海岸與產業'],
+  ['哪個組合最能解釋廬山要重新評估溫泉設施位置？',['只看遊客數量','溪水曾暴漲，後續調查也發現地層滑動','只比較兩地飯店名稱'],1,'過往災害與後續調查，兩種資料都和安全選址有關。','90','開發與保育'],
+  ['為減少地層下陷，哪項措施較能回應超抽地下水的成因？',['把地面填高後照原本抽水量繼續抽','在井旁裝設招牌','調整用水方式，減少從地下抽水'],2,'減少抽水量才從原因著手。','91','開發與保育'],
+  ['有人建議只美化河岸。想回應愛河案例的汙染問題，還要做什麼？',['收集與處理排入河川的汙水','把河岸的路燈換成同一顏色','在河旁舉辦更多活動'],0,'美化河岸可改善空間，汙水處理可以回應汙染來源。','92','開發與保育'],
+  ['想在保護區旁設遊客服務站，哪種做法最適合先評估？',['先蓋滿再觀察','查棲地與淹水資料，聽取居民等不同角色的意見','只比較預計販售的商品'],1,'地理證據與多元觀點可幫助我們評估好處與可能的影響。','90–93','開發與保育'],
+  ['班級做減塑行動，想知道措施有沒有效果。該記錄什麼？',['只記錄誰最早到海邊','只問老師喜不喜歡海岸','用相同方式比較行動前後的一次性用品用量'],2,'先建立比較的方法，才知道行動後有沒有改變。','93','開發與保育'],
+];
+const plans = [
+  ['甲｜原地擴建','在低地鋪設較大的停車場，滿足假日車位需求。施工前要檢視淹水和棲地影響。'],
+  ['乙｜保留低地','把車位設在已開發的較高處，保留低地並設小團導覽。需安排接駁，走路距離也會增加。'],
+  ['丙｜小規模試辦','先使用既有設施，暫緩新增車位。用一個月記錄遊客、噪音和積水，再討論要不要改。'],
+];
+const localEvidence = [
+  '資料 A｜低地大雨後常積水，水會慢慢流回排水道。',
+  '資料 B｜岸邊的草地在清晨可觀察到水鳥覓食。',
+  '資料 C｜假日下午車位不足，店家希望改善交通與來客動線。',
+  '資料 D｜較高處有一塊已鋪面的場地，步行約 10 分鐘可到岸邊。',
+];
+
+const $ = (selector, root = document) => root.querySelector(selector);
+const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+  '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;',
+})[char]);
+const main = $('#main');
+const storageKey = 'hanlin-land-inquiry-115-v1';
+const fresh = () => ({predictions:{}, tasks:{}, tools:{}, transfer:{}, quizAnswers:{}, best:null, bestReview:[]});
+function restore() {
+  try { return Object.assign(fresh(), JSON.parse(localStorage.getItem(storageKey) || '{}')); }
+  catch { return fresh(); }
+}
+let state = restore();
+let currentQuiz = 0;
+let quizFinished = false;
+let storageOK = true;
+const fourth = {id:'transfer', number:'第四站', tab:'宜蘭行動提案', color:'gold-tone', detail:'比較三種計畫，為海岸提出有證據的建議。'};
+const route = [...lessons, fourth];
+const requiredTasks = ['evidence','table','q0','q1','q2','scenario'];
+const lessonDone = lesson => requiredTasks.every(key => state.tasks[lesson.id + '-' + key] === true);
+const transferDone = () => Boolean(state.transfer.submitted);
+const totalDone = () => lessons.filter(lessonDone).length + Number(transferDone());
+function persist() {
+  try { localStorage.setItem(storageKey, JSON.stringify(state)); }
+  catch { storageOK = false; }
+  $('#nav-progress').textContent = totalDone() + '/4';
+  const indicator = $('#lesson-status');
+  if (indicator) {
+    const lesson = lessons.find(entry => entry.id === indicator.dataset.lesson);
+    const count = requiredTasks.filter(key => state.tasks[lesson.id + '-' + key]).length;
+    indicator.textContent = lessonDone(lesson) ? '本課任務完成' : '本課已完成 ' + count + ' / ' + requiredTasks.length + ' 個任務';
+  }
+}
+function show(node, message, good) {
+  node.className = 'live ' + (good ? 'good' : 'hint');
+  node.textContent = message;
+}
+const source = page => '翰林版五上社會 p.' + page;
+function banner(kicker, title, explanation, tone='fern') {
+  return `<header class="page-banner ${tone}"><p class="eyebrow">${kicker}</p><h1 tabindex="-1">${title}</h1><p>${explanation}</p></header>`;
+}
+function steps(items) {
+  return `<nav class="step-links" aria-label="本頁任務">${items.map(([id, label])=>
+    `<a href="#${id}" data-jump="${id}">${label}</a>`
+  ).join('')}</nav>`;
+}
+function panel(id, stage, label, content, tone='fern') {
+  return `<section class="panel ${tone}" id="${id}" aria-labelledby="${id}-title">
+    ${stage ? `<p class="stage">${stage}</p>` : ''}
+    <h2 id="${id}-title" tabindex="-1">${label}</h2>${content}
+  </section>`;
+}
+function figure(id) {
+  const [file, name, page, alt] = visuals[id];
+  return `<figure class="source-figure"><button class="figure-open" type="button" data-figure="${id}" aria-label="放大示意圖：${name}">
+    <img loading="lazy" src="${imageData[file]}" alt="${alt}"></button>
+    <figcaption>${name}<span>p.${page} · 點圖放大</span></figcaption></figure>`;
+}
+function choice(type, name, index, text, checked=false) {
+  return `<label class="choice"><input type="${type}" name="${name}" value="${index}" ${checked?'checked':''}>
+    <span class="choice-text">${text}<small data-choice-feedback></small></span></label>`;
+}
+function questionHtml(item, id, choiceIndex) {
+  return `<form class="question-box" id="${id}" novalidate>
+    <fieldset><legend>${item[0]}</legend><div class="options">
+    ${item[1].map((option,i)=>choice('radio',id+'-option',i,option,i===choiceIndex)).join('')}
+    </div></fieldset><button class="quiet" type="submit">檢查答案</button>
+    <p class="live" role="status"></p>
+  </form>`;
+}
+function bindQuestion(item, id, tracks) {
+  const form = document.getElementById(id);
+  const feedback = $('.live', form);
+  if (tracks && state.tasks[id]) show(feedback, '已完成。你可以重新作答練習。', true);
+  form.addEventListener('change', () => { feedback.textContent = ''; });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const answer = $('input:checked', form);
+    if (!answer) { show(feedback,'先選一個答案。',false); return; }
+    const good = Number(answer.value) === item[2];
+    show(feedback, (good?'答對了！':'再想一想。') + item[3] + '（課本 p.' + item[4] + '）', good);
+    if (good && tracks) { state.tasks[id] = true; persist(); }
+  });
+}
+function renderHome() {
+  main.innerHTML = `<section class="hero" aria-labelledby="home-title">
+    <div class="hero-image"><img src="${imageData['hero.jpg']}" alt="層疊山丘延伸到海邊，綠色岬角伸入海面"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">翰林版五上社會 · 土地的利用與變遷</p>
+      <h1 id="home-title" tabindex="-1">山海之間<em>臺灣土地探究站</em></h1>
+      <p class="question">從山地走到海岸。人們怎麼使用土地？這些選擇又會怎麼改變環境？</p>
+      <div class="actions"><a class="button gold" href="#land">開始第一站</a><a class="hero-alt" href="#warmup" data-jump="warmup">先練習讀圖</a></div>
+    </div>
+  </section>
+  <section aria-labelledby="route-title">
+    <header class="home-head"><div><h2 id="route-title">探究路線</h2><p>看圖找證據、比較不同地方，再做一個有理由的決定。</p></div></header>
+    <div class="route-grid">${route.map(item=>`<a class="route-card ${item.color}" href="#${item.id}">
+      <small>${item.number}</small><h3>${item.tab}</h3><p>${item.detail}</p>
+      <span class="route-state">${(item===fourth ? transferDone() : lessonDone(item))?'已完成':item.pages?'課本 p.'+item.pages:'宜蘭模擬案例'}</span>
+    </a>`).join('')}</div>
+  </section>
+  ${panel('warmup','','讀圖暖身', `<p>先用圖例和上、下游找方向。這兩題用來練習讀圖。</p>
+    <div class="grid two">${warmups.map((item,i)=>questionHtml(item,'warm-'+i)).join('')}</div>`)}`;
+  warmups.forEach((item,i)=>bindQuestion(item,'warm-'+i,false));
+}
+function evidenceHtml(lesson) {
+  const id = lesson.id + '-evidence';
+  return `<form id="${id}" class="question-box evidence" novalidate>
+    <fieldset><legend>${lesson.evidence.prompt}</legend>
+    <div class="options">${lesson.evidence.options.map(([text],index)=>
+      choice('checkbox',id,index,text,(state.tools[id]||[]).includes(index))
+    ).join('')}</div></fieldset>
+    <button class="button wand" type="submit"><i aria-hidden="true">✦</i> 用魔法棒檢核證據</button>
+    <p class="live" role="status"></p>
+  </form>`;
+}
+function bindEvidence(lesson) {
+  const id = lesson.id + '-evidence';
+  const form = document.getElementById(id);
+  const feedback = $('.live',form);
+  const button = $('button',form);
+  if (state.tasks[id]) show(feedback,'已完成證據檢核。',true);
+  form.addEventListener('change', () => {
+    $$('.choice',form).forEach(label => {
+      delete label.dataset.result;
+      $('[data-choice-feedback]',label).textContent = '';
+    });
+    feedback.textContent = '';
+    state.tools[id] = $$('input:checked',form).map(input=>Number(input.value));
+    persist();
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const picked = $$('input:checked',form);
+    if (!picked.length) { show(feedback,'先選至少一項，再用魔法棒檢查。',false); return; }
+    button.classList.remove('cast');
+    requestAnimationFrame(()=>button.classList.add('cast'));
+    let matched = 0;
+    picked.forEach(input=>{
+      const [,correct,reason] = lesson.evidence.options[Number(input.value)];
+      const label = input.closest('.choice');
+      label.dataset.result = correct ? 'good' : 'hint';
+      $('[data-choice-feedback]',label).textContent = (correct ? '有證據。' : '再看圖。') + reason;
+      if (correct) matched++;
+    });
+    const total = lesson.evidence.options.filter(item=>item[1]).length;
+    const good = matched === total && picked.length === total;
+    show(feedback, good ? '魔法棒確認：證據都找齊了！' : `已找到 ${matched} / ${total} 條證據。看過選項旁的提示，可以調整後重試。`, good);
+    if (good) { state.tasks[id] = true; persist(); }
+  });
+}
+function toolHtml(lesson) {
+  const id = lesson.id + '-table';
+  const {name,intro,columns,rows,options} = lesson.tool;
+  const saved = state.tools[id] || [];
+  return `<h3>${name}</h3><p>${intro}</p>
+  <form id="${id}" novalidate>
+    <div class="table-frame"><table class="tool-table">
+      <thead><tr>${columns.map(col=>`<th scope="col">${col}</th>`).join('')}</tr></thead>
+      <tbody>${rows.map(([condition],i)=>`<tr><th scope="row" id="${id}-row-${i}">${condition}</th>
+        <td><select aria-labelledby="${id}-row-${i}"><option value="">選一項</option>
+        ${options.map((option,index)=>`<option value="${index}" ${saved[i]===String(index)?'selected':''}>${option}</option>`).join('')}
+        </select><span class="inline-feedback live"></span></td></tr>`).join('')}</tbody>
+    </table></div>
+    <button class="button" type="submit">檢查配對</button><p class="live tool-summary" role="status"></p>
+  </form>`;
+}
+function bindTool(lesson) {
+  const id = lesson.id + '-table';
+  const form = document.getElementById(id);
+  const selects = $$('select',form);
+  const summary = $('.tool-summary',form);
+  if (state.tasks[id]) show(summary,'已完成配對。你可以重新比較。',true);
+  form.addEventListener('change', event => {
+    event.target.nextElementSibling.textContent = '';
+    summary.textContent = '';
+    state.tools[id] = selects.map(select=>select.value);
+    persist();
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    let matched = 0;
+    selects.forEach((select,index)=>{
+      const [,answer,reason] = lesson.tool.rows[index];
+      const good = select.value !== '' && Number(select.value) === answer;
+      if (good) matched++;
+      show(select.nextElementSibling,
+        select.value === '' ? '先完成這一列。' : (good ? '配對正確。' : '回讀左欄和線索。')+reason,good);
+    });
+    const good = matched === selects.length;
+    show(summary,good?'每一列都配對成功。':`已配對 ${matched} / ${selects.length} 列。讀完提示後再試一次。`,good);
+    if (good) { state.tasks[id] = true; persist(); }
+  });
+}
+function renderLesson(lesson) {
+  const {id,number,question,detail,color,pages,scene,prediction,rethink,how,figures,extras,cards,tasks,scenario} = lesson;
+  const upcoming = route[route.indexOf(lesson)+1];
+  const isLand = id === 'land';
+  const knowledge = '<details open id="'+id+'-cards"><summary>讀一讀｜本課知識卡</summary><div class="grid two">'+
+    cards.map(([title,body,page],index)=>'<article class="knowledge-card"><h3>'+title+'</h3><p>'+body+'</p>'+
+      (isLand ? cardIllustration(index) : '')+'<small class="sources">課本 p.'+page+'</small></article>').join('')+
+    '</div></details>';
+  const evidence = '<p>'+how+'</p><div class="grid '+(figures.length===3?'three':'two')+'">'+
+    figures.map(figure).join('')+'</div><p class="sources">教學示意圖 · 參照翰林版五上社會第四單元</p>'+evidenceHtml(lesson);
+  const navigation = [[id+'-start','投入｜先預測']];
+  if (isLand) navigation.push([id+'-cards','讀一讀｜知識卡']);
+  navigation.push([id+'-look','聚焦｜找證據'],[id+'-sort','組織｜比一比'],[id+'-apply','遷移｜試一試']);
+  main.innerHTML = banner(number+' · 課本 p.'+pages,question,detail,color)
+    + steps(navigation)
+    + panel(id+'-start','投入','先做一個預測',`<p>${scene}</p>
+      <fieldset id="prediction" class="question-box"><legend>我目前的想法</legend><div class="options">
+       ${prediction.map((entry,i)=>choice('radio',id+'-prediction',i,entry,state.predictions[id]===i)).join('')}
+      </div><p class="live" role="status">${Number.isInteger(state.predictions[id])?'已記下你的預測。':''}</p></fieldset>`,color)
+    + (isLand ? panel('land-read','聚焦','讀一讀知識卡',knowledge,color) : '')
+    + panel(id+'-look','聚焦','用示意圖找證據',
+      evidence + (isLand ? '' : knowledge) +
+      (extras.length ? '<details><summary>延伸讀圖</summary><div class="grid two">'+extras.map(figure).join('')+'</div></details>' : ''),color)
+    + panel(id+'-sort','組織','把線索排在一起',`<p>${rethink}</p>${toolHtml(lesson)}
+       <details open><summary>三道探究挑戰</summary>${tasks.map((task,index)=>questionHtml(task,id+'-q'+index)).join('')}</details>`,color)
+    + panel(id+'-apply','遷移','用在生活裡',`<p>遇到新的情況，選一個最有證據支持的做法。</p>
+       ${questionHtml(scenario,id+'-scenario')}
+       <div class="actions"><a href="#${upcoming.id}" class="button">前往${upcoming.number}</a><a href="#home" class="quiet">回到探究地圖</a></div>
+       <p id="lesson-status" data-lesson="${id}" role="status" class="sources"></p>`,color);
+  $('#prediction').addEventListener('change',event=>{
+    state.predictions[id] = Number(event.target.value);
+    show($('#prediction .live'),'已記下預測。讀完圖後，可以回來調整。',true);
+    persist();
+  });
+  bindEvidence(lesson);
+  bindTool(lesson);
+  tasks.forEach((task,index)=>bindQuestion(task,id+'-q'+index,true));
+  bindQuestion(scenario,id+'-scenario',true);
+}
+function renderTransfer() {
+  const draft = state.transfer;
+  const roles = ['居民','店家','遊客','生態觀察志工'];
+  main.innerHTML = banner('第四站 · 宜蘭模擬案例','溪口的空地怎麼用？','把前三站的概念用在一個社區提案。以下資料為教學情境。','gold-tone')
+    + panel('case','','宜蘭溪口社區的委託',`<p>一處溪口旁有低窪空地，假日常有遊客。地方在討論停車、遊憩、淹水和水鳥棲地。請先讀四份資料，再作決定。</p>
+      <div class="grid two transfer-grid">${localEvidence.map(text=>`<div class="note">${text}</div>`).join('')}</div>
+      <h3>三種做法</h3><div class="plan-list">${plans.map(([name,info])=>`<article class="plan-row"><h4>${name}</h4><p>${info}</p></article>`).join('')}</div>
+      <details><summary>用不同角色的角度看看</summary><div class="grid two">
+        <div class="note">居民希望下雨好排水，平日少受噪音干擾。</div><div class="note">店家希望旅客好到達，也擔心人潮減少。</div>
+        <div class="note">遊客在意交通與到岸邊的便利，願意配合適當的引導。</div><div class="note">生態觀察志工希望保留水鳥覓食的空間。</div>
+      </div></details>`,'gold-tone')
+    + panel('proposal','','寫下你的選擇和理由',`<p>三種提案都可以討論。選出做法，再用兩份資料支持你的理由，說明一種可能的影響。</p>
+      <form id="proposal-form" class="question-box" novalidate>
+        <fieldset><legend>我支持的做法</legend><div class="options">${plans.map(([title],i)=>choice('radio','plan',i,title,draft.plan===String(i))).join('')}</div></fieldset>
+        <fieldset><legend>我引用的資料（至少兩份）</legend><div class="options">${localEvidence.map((text,i)=>choice('checkbox','proof',i,text,(draft.proof||[]).includes(String(i)))).join('')}</div></fieldset>
+        <label class="form-field"><span>我想先聽誰的意見？</span><select name="role"><option value="">選角色</option>
+          ${roles.map(role=>`<option ${draft.role===role?'selected':''}>${role}</option>`).join('')}</select></label>
+        <label class="form-field"><span>我的理由與需要留意的影響</span><textarea name="reason" maxlength="500" placeholder="根據資料＿＿和＿＿，我支持＿＿，因為＿＿。我也會留意＿＿。">${escapeHtml(draft.reason)}</textarea></label>
+        <label class="form-field"><span>我要如何知道這個方法有效？</span><textarea name="followup" maxlength="350" placeholder="試辦＿＿週後，我會觀察或比較＿＿。">${escapeHtml(draft.followup)}</textarea></label>
+        <div class="actions"><button type="submit" class="button">檢查並完成提案</button><a class="quiet" href="#log">查看我的紀錄</a></div>
+        <p class="live" role="status"></p>
+      </form>
+      <details><summary>提案完成後，對照一個示例</summary><div class="note"><p>我支持乙案。資料 A 顯示低地容易積水，資料 B 顯示水鳥會在草地找食物，所以我想保留低地。店家可能擔心旅客走太遠，我會先和店家討論接駁。試辦四週後，比較遊客的到達時間、草地的水鳥數和雨後積水狀況。</p></div></details>`,'gold-tone')
+    + panel('extension','','延伸｜房子也是人與土地的選擇',`<p>對照課本 p.94–95。澎湖花宅用當地石材砌矮牆替作物擋風，魯凱族石板屋以在地石材和堆疊技術因應環境。找出兩者共同的做法，再想想你家附近有什麼設計也能解決環境帶來的問題。</p>
+      <div class="actions"><a href="#quiz" class="button">進入單元檢核</a><a href="#home" class="quiet">回到探究地圖</a></div>`,'gold-tone');
+  const form = $('#proposal-form');
+  const feedback = $('.live',form);
+  const inputs = () => {
+    const data = new FormData(form);
+    return {plan:data.get('plan'),proof:data.getAll('proof'),role:data.get('role'),reason:data.get('reason'),followup:data.get('followup')};
+  };
+  if (draft.submitted) show(feedback,'提案已完成。你可以再修訂。',true);
+  form.addEventListener('input',()=>{
+    state.transfer = {...inputs(),submitted:false};
+    feedback.textContent='';
+    persist();
+  });
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+    const entry = inputs();
+    const missing = [];
+    if (entry.plan===null) missing.push('選一項方案');
+    if (entry.proof.length<2) missing.push('引用兩份資料');
+    if (!entry.role) missing.push('選一個角色');
+    if (!entry.reason.trim()) missing.push('寫下理由與影響');
+    if (!entry.followup.trim()) missing.push('寫下觀察方法');
+    if (missing.length) { show(feedback,'還需要' + missing.join('、') + '。',false); return; }
+    state.transfer = {...entry,submitted:true};
+    persist();
+    show(feedback,'提案已完成。讀給同學聽，請他確認兩份資料是否支持你的理由。',true);
+  });
+}
+function renderQuiz() {
+  const answered = Object.keys(state.quizAnswers).length;
+  quizFinished = quizFinished || Boolean(state.quizSubmitted);
+  let body;
+  if (quizFinished) {
+    const correct = quiz.filter((item,i)=>state.quizAnswers[i]===item[2]).length;
+    const percent = Math.round(correct*100/quiz.length);
+    const review = [...new Set(quiz.filter((item,i)=>state.quizAnswers[i]!==item[2]).map(item=>item[5]))];
+    body = `<p class="quiz-result" role="status"><strong>${correct} / ${quiz.length} 題答對，${percent} 分</strong>
+      ${review.length?'可以回頭複習：'+review.join('、')+'。':'你已能用證據說明三課的重點。'}</p>
+      <p>本機最高紀錄 ${state.best} 分</p>
+      <details><summary>回看逐題解析</summary>
+        ${quiz.map((q,i)=>`<div class="question-box"><h3>${i+1}．${q[0]}</h3>
+        <p>${state.quizAnswers[i]===q[2]?'你答對了。':'你的答案：'+q[1][state.quizAnswers[i]]+'。'} 正解：${q[1][q[2]]}。</p>
+        <p>${q[3]}（課本 p.${q[4]}）</p></div>`).join('')}
+      </details>
+      <div class="actions"><button class="button" id="retry-quiz" type="button">重新練習</button><a class="quiet" href="#log">查看學習紀錄</a></div>`;
+  } else {
+    const q = quiz[currentQuiz];
+    const picked = state.quizAnswers[currentQuiz];
+    const locked = Number.isInteger(picked);
+    body = `<div class="quiz-meta"><span>第 ${currentQuiz+1} 題 / 共 ${quiz.length} 題</span><span>已作答 ${answered} 題</span></div>
+      <progress max="${quiz.length}" value="${answered}" aria-label="檢核作答進度"></progress>
+      <form class="question-box" id="quiz-form" novalidate>
+      <fieldset ${locked?'disabled':''}><legend>${q[0]}</legend><div class="options">${q[1].map((option,i)=>choice('radio','quiz-option',i,option,i===picked)).join('')}</div></fieldset>
+      ${locked?'':'<button class="button" type="submit">送出本題</button>'}
+      <p class="live ${locked?(picked===q[2]?'good':'hint'):''}" role="status">
+        ${locked?(picked===q[2]?'答對了！':'正解：'+q[1][q[2]]+'。')+q[3]+'（課本 p.'+q[4]+'）':''}</p>
+      </form><div class="actions">
+        <button type="button" class="quiet" id="prev-quiz" ${!currentQuiz?'disabled':''}>上一題</button>
+        ${currentQuiz<quiz.length-1
+          ?`<button type="button" class="quiet" id="next-quiz" ${!locked?'disabled':''}>下一題</button>`
+          :`<button type="button" class="button" id="finish-quiz" ${answered<quiz.length?'disabled':''}>查看總分</button>`}
+      </div>`;
+  }
+  main.innerHTML = banner('十五題 · 三課統整','單元檢核','從讀圖、比較到評估方案。每題送出後有解析，完成後可再練習。')
+    + panel('assessment','',quizFinished?'本次檢核結果':'準備好就作答',body);
+  const repaint = () => {renderQuiz(); $('#assessment-title').focus({preventScroll:true});};
+  if (quizFinished) {
+    $('#retry-quiz').addEventListener('click',()=>{
+      currentQuiz = 0;
+      quizFinished = false;
+      state.quizAnswers = {};
+      state.quizSubmitted = false;
+      persist();
+      repaint();
+    });
+    return;
+  }
+  const form = $('#quiz-form');
+  form.addEventListener('submit',event=>{
+    event.preventDefault();
+    if (Number.isInteger(state.quizAnswers[currentQuiz])) return;
+    const answer = $('input:checked',form);
+    if (!answer) {show($('.live',form),'先選一個答案。',false); return;}
+    state.quizAnswers[currentQuiz]=Number(answer.value);
+    persist();
+    renderQuiz();
+    $('#quiz-form .live').setAttribute('tabindex','-1');
+    $('#quiz-form .live').focus({preventScroll:true});
+  });
+  $('#prev-quiz').addEventListener('click',()=>{ if (currentQuiz > 0) {currentQuiz--;repaint();} });
+  $('#next-quiz')?.addEventListener('click',()=>{currentQuiz++;repaint();});
+  $('#finish-quiz')?.addEventListener('click',()=>{
+    if (Object.keys(state.quizAnswers).length !== quiz.length) return;
+    const score = Math.round(quiz.filter((item,i)=>state.quizAnswers[i]===item[2]).length*100/quiz.length);
+    if (state.best===null || score>=state.best) {
+      state.best=score;
+      state.bestReview=[...new Set(quiz.filter((item,i)=>state.quizAnswers[i]!==item[2]).map(item=>item[5]))];
+    }
+    state.quizSubmitted = quizFinished = true;
+    persist();
+    repaint();
+  });
+}
+
+function renderLog() {
+  const draft = state.transfer;
+  const eligible = totalDone()===4 && state.best!==null && state.best>=80;
+  const summary = route.map(item=>{
+    const finished = item===fourth ? transferDone() : lessonDone(item);
+    return `<li><a href="#${item.id}">${item.tab}</a>　${finished?'已完成':'待完成'}</li>`;
+  }).join('');
+  main.innerHTML = banner('學習進度','我的探究紀錄','進度與提案儲存在目前使用的瀏覽器。姓名或暱稱只會用在你列印的學習證書。')
+    + panel('progress-log','','目前進度',`<p>已完成 ${totalDone()} / 4 站。最高檢核分數 ${state.best===null?'尚未送出':state.best+' 分'}。</p>
+      <progress max="4" value="${totalDone()}" aria-label="探究任務完成進度"></progress><ul>${summary}</ul>
+      ${state.bestReview.length?`<p>可回頭複習 ${state.bestReview.join('、')}。</p>`:''}
+      ${storageOK?'':'<p class="live hint">目前環境無法寫入瀏覽器儲存，本次進度只在網頁開啟時保留。</p>'}`)
+    + panel('saved-proposal','','我的宜蘭提案',draft.submitted || draft.reason
+      ?`<p><strong>${plans[Number(draft.plan)] && draft.plan!==null?plans[Number(draft.plan)][0]:'尚未選擇方案'}</strong>　${draft.submitted?'已完成':'草稿'}</p>
+        <p class="quiz-result">${escapeHtml(draft.reason)}</p>
+        <p>我要觀察：${escapeHtml(draft.followup)}</p>
+        <div class="actions"><a class="quiet" href="#transfer">回去修改提案</a></div>`
+      :'<p>完成第四站後，這裡可以查看你的提案。</p><a class="quiet" href="#transfer">前往第四站</a>')
+    + panel('achievement','','學習證書',eligible
+      ?`<p>你已完成四站，檢核也達到 80 分。輸入你想印在證書上的名字，接著可在列印視窗存成 PDF。</p>
+        <form id="certificate-form"><label class="form-field"><span>姓名或暱稱</span><input class="text-input print-name" name="printname" type="text" maxlength="28" required autocomplete="off"></label>
+        <button type="submit" class="button">列印或存成 PDF</button></form>`
+      :'<p>完成四站任務，並在單元檢核達到 80 分，就能列印證書。</p>');
+  $('#certificate-form')?.addEventListener('submit',event=>{
+    event.preventDefault();
+    const name = new FormData(event.currentTarget).get('printname').trim();
+    if (!name) return;
+    $('#certificate').innerHTML=`<p>翰林版五上社會 · 土地的利用與變遷</p><h1>土地探究學習證書</h1><p>${escapeHtml(name)}</p>
+      <p>完成山海之間四站任務，能讀圖、整理證據並提出土地利用方案。</p><p>單元檢核最高紀錄 ${state.best} 分</p>`;
+    document.body.classList.add('print-certificate');
+    window.print();
+  });
+}
+window.addEventListener('afterprint',()=>{document.body.classList.remove('print-certificate'); $('#certificate').textContent='';});
+
+function teacherTable(columns,rows) {
+  return `<div class="table-frame" tabindex="0" aria-label="${columns[0]}表格">
+    <table class="teacher-table"><thead><tr>${columns.map(cell=>`<th scope="col">${cell}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(([head,...cells])=>`<tr><th scope="row">${head}</th>${cells.map(cell=>`<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>`;
+}
+function renderTeacher() {
+  const curriculumUrl='https://stv.naer.edu.tw/data/course_outline/pta_18535_6408773_60398.pdf';
+  main.innerHTML = banner('教師備課 · 翰林版五上社會第四單元','教材分析與教學安排','單元提問：自然環境如何影響人們使用土地的方式？人的選擇又如何改變環境？')
+    + panel('analysis','','文本的概念結構',`<p>核心概念是人地互動。依序讀出<strong>環境條件、人的選擇、對生活與環境的影響</strong>。用不同地方或時期的證據，檢查自己提出的解釋。</p>
+      ${teacherTable(['教材範圍','事例與概念','預期學生可以說明'],
+      [
+        ['第 1 課 · p.78–85','板塊與地形形塑、河川上下游、五種地形案例。概念：空間、適應、變遷。','地形與水源會帶來機會及限制。太平山、桃園埤塘的利用也會隨政策、產業與保育觀念變動。'],
+        ['第 2 課 · p.86–89','七股潟湖、北部岬灣、東部海崖、南部珊瑚礁。概念：區域差異、適應。','先以圖證比較岸形或水域條件，再解釋哪種活動適合。港口是否可用仍需水深、風浪等證據。'],
+        ['第 3 課 · p.90–93','廬山、超抽地下水、愛河、海岸垃圾。概念：因果、風險、永續。','從開發需求追到可能影響，再用安全、生活及生態三項條件評估做法。'],
+        ['課本延伸 · p.94–99','風土建築與臺灣農業發展年表。概念：調適、延續與改變。','網站以花宅與石板屋作為遷移延伸。可另讀 p.96–99，追問水圳、工具或作物如何改變土地利用。'],
+      ])}
+      <div class="note"><strong>可遷移的概念通則</strong><p>人們會因應環境條件與當時需求，選擇不同的土地利用方式。人的選擇也會改變環境，因而需要根據證據調整做法。</p></div>`)
+    + panel('curriculum','','108 課綱與可見的學習成果',`<p>網站把課綱重點轉為學生可以完成的讀圖、比較、解釋與提案。</p>
+      ${teacherTable(['課綱重點','網站中的學習證據'],[
+        ['Ab-Ⅲ-3 · 自然環境、災害、經濟活動與生活空間','從桃園埤塘、四種海岸或廬山案例，說出一組條件與利用方式的關係。'],
+        ['Af-Ⅲ-1 · 關注永續相關議題','從汙水、抽水和海岸垃圾案例，辨別哪些做法能降低對環境的影響。'],
+        ['3b-Ⅲ-2 · 摘取、整理與判讀資料','用 p.80、p.86–87 的圖例、位置與圖說勾選證據，並解釋圖上線索的用途。'],
+        ['1c-Ⅲ-2 · 分析關係與推測發展','藉交叉比對表解釋兩種海岸的利用差異。改變一項條件，再預測可能影響。'],
+        ['3d-Ⅲ-2 · 探究原因、影響並選擇方案','比較宜蘭溪口的三個方案，引用至少兩份資料，說明取捨及追蹤方法。'],
+        ['社-E-A2、社-E-B1、社-E-C1','查考過程與影響，運用圖像及文字表達，關懷地方的環境與公共利益。討論時可再結合 3c-Ⅲ-1。'],
+      ])}<p class="sources"><a href="${curriculumUrl}" target="_blank" rel="noopener noreferrer">正式課綱｜國家教育研究院</a></p>`)
+    + panel('sequence','','九節課建議走法',`${teacherTable(['節次','探究策略','教材與形成性評量'],[
+      ['第 1–2 節 · 地形','看圖預測、證據勾選、條件與用途配對','p.78–85。用 p.80 示意圖追河流，說明桃園埤塘的「條件、行動、用途」，對照太平山的變遷。'],
+      ['第 3–4 節 · 海岸','比較與對照、交叉比對表','p.86–89。先比七股和岬灣，再加入東部及南部。學生說明一條圖像證據與一項資料限制。'],
+      ['第 5–6 節 · 保育','看圖讀事件、因果鏈、T 圖表','p.90–93。把廬山開發、災害、調查與遷移依序串連，將愛河案例分成問題和回應。'],
+      ['第 7 節 · 統整','概念歸納、單元檢核','寫下兩個案例共同呈現的通則，再用不同的第三個例子檢驗。'],
+      ['第 8–9 節 · 遷移','多元觀點與證據提案','分角色聽意見，在網站寫下宜蘭案例的主張、證據、理由與追蹤方法。用同儕回饋修正。'],
+    ])}
+    <div class="note"><strong>追問句</strong><p>「指給我看，你從圖上哪裡找到線索？」、「你引用的資料能證明什麼？」、「如果用水或遊客人數改變，你的方案需要調整哪裡？」</p></div>`)
+    + panel('rubric','','宜蘭行動提案評量規準',`<p>用口頭說明或站內文字作為評量作品，依下表給回饋。</p>
+     ${teacherTable(['觀察面向','發展中','達成','進階'],[
+       ['證據與推論','說出自己的喜好或一條線索。','引用兩份資料，說明它們如何支持方案。','說出資料的限制，並提出還需要查的資料。'],
+       ['比較與取捨','說出做法。','說出方案的好處和一項可能的影響。','能說明不同角色的觀點，提出調整方式。'],
+       ['行動與追蹤','提出籠統的希望。','提出可觀察的項目和時間。','說明如何比較行動前後的資料，依結果修正。'],
+     ])}
+     <p class="sources">網站示意圖依《翰林版國小社會五上》第四單元改繪。宜蘭提案為課堂模擬情境。</p>`);
+}
+function render() {
+  const hash = location.hash.slice(1);
+  const id = hash === 'land-cards' ? 'land' : hash;
+  const lesson = lessons.find(item=>item.id===id);
+  if (lesson) renderLesson(lesson);
+  else if (id==='transfer') renderTransfer();
+  else if (id==='teacher') renderTeacher();
+  else if (id==='quiz') renderQuiz();
+  else if (id==='log') renderLog();
+  else renderHome();
+  const topId = ['teacher','quiz','log'].includes(id) ? id : 'home';
+  $$('.main-nav a,.log-link').forEach(link=>{
+    if (link.hash === '#'+topId) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  persist();
+  if (hash === 'land-cards') requestAnimationFrame(() => {
+    const cards = $('#land-cards');
+    if (cards) {
+      cards.scrollIntoView({block:'start'});
+      $('summary',cards).focus({preventScroll:true});
+    }
+  });
+}
+document.addEventListener('click',event=>{
+  const jump = event.target.closest('[data-jump]');
+  if (jump) {
+    const entry = document.getElementById(jump.dataset.jump);
+    if (entry) {
+      event.preventDefault();
+      entry.scrollIntoView({block:'start'});
+      if (entry instanceof HTMLDetailsElement) entry.open = true;
+      $('h2, summary',entry)?.focus({preventScroll:true});
+    }
+  }
+  const play = event.target.closest('[data-card-play]');
+  if (play) {
+    const illustration = $('.card-art',play.closest('.knowledge-card'));
+    illustration.classList.remove('is-playing');
+    illustration.getBoundingClientRect();
+    illustration.classList.add('is-playing');
+  }
+  const button = event.target.closest('[data-figure]');
+  if (button) {
+    const [file,name,page,alt] = visuals[button.dataset.figure];
+    $('#figure-title').textContent = name;
+    $('#figure-image').src = imageData[file];
+    $('#figure-image').alt = alt;
+    $('#figure-credit').textContent = '教學示意 · 參照' + source(page);
+    $('#figure-dialog').showModal();
+  }
+});
+$('.skip').addEventListener('click',event=>{event.preventDefault();main.focus();main.scrollIntoView();});
+window.addEventListener('hashchange',()=>{
+  render();
+  if (location.hash !== '#land-cards') {
+    window.scrollTo({top:0,behavior:'instant'});
+    $('h1',main)?.focus({preventScroll:true});
+  }
+});
+currentQuiz = quiz.findIndex((_,i)=>!Number.isInteger(state.quizAnswers[i]));
+if (currentQuiz<0) currentQuiz=quiz.length-1;
+render();
+
+</script>
+</body>
+</html>
